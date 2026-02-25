@@ -1,2 +1,2 @@
 # Serandib-watch
-This is fr serandib watch store which is newly started.
+This is for serandib watch store which is newly started.
